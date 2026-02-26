@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Sky Wide Tours",
+    "desc": "Responsive Website Built using Html, Css, javascript. It Enabled Users to Explore destinations and Book Tour Packages.",
+    "image": "tour.png",
+    "links": {
+      "view": "https://sirishapro.netlify.app/",
+      "code": "https://github.com/sirisha2004/Sky-Wide-Tours"
+    }
+  },
+  {
+    "name": "Voice AI Assistance",
+    "desc": "Created a client side voice assistant using JavaScript and Web Speech API, enabling speech recognition, TTS, and command automation.",
+    "image": "voice Ai.png",
+    "links": {
+      "view": "https://sirisha2004.github.io/Voice-Ai-Assistance/",
+      "code": "https://github.com/sirisha2004/Voice-Ai-Assistance"
+    }
+  },
+  {
+    "name": "Check Weather",
+    "desc": " Developed a JavaScript based weather app with realtime API data, city suggestions, dark/light mode, and a modern responsive UI.",
+    "image": "weather.png",
+    "links": {
+      "view": "https://sirisha2004.github.io/Check-weather/",
+      "code": "https://github.com/sirisha2004/Check-weather"
+    }
+  },
+  {
+    "name": "Modern Web Based Calculator",
+    "desc": "A Simple and responsive calculator built using HTML, CSS, and JavaScript. It supports basic arithmetic operations with a clean and easytouse interface.",
+    "image": "calculator.png",
+    "links": {
+      "view": "https://sirisha2004.github.io/modern-web-based-calculator/",
+      "code": "https://github.com/sirisha2004/modern-web-based-calculator"
+    }
+  }
+]
